@@ -3,6 +3,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ParallaxBackground from "../components/ParallaxBackground";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata = {
   title: "Mohammad Aditya Lazuardi | Portfolio",
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
           <Footer className="relative z-50" />
         </div>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
